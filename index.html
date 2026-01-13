@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Boruch Transportes - Especialistas em transporte terceirizado para empresas.">
+    <title>Boruch Transportes - Transporte Terceirizado para Empresas</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="imagens/logo.png" type="image/png">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+            scroll-behavior: smooth;
+        }
+        
+        /* Menu fixo suave */
+        header {
+            transition: all 0.3s ease;
+        }
+        
+        header.scrolled {
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            background-color: rgba(255,255,255,0.98);
+        }
+        
+        .btn-whatsapp {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 99;
+            background-color: #25D366;
+            color: white;
+            border-radius: 50px;
+            width: 60px;
+            height: 60px;
+            font-size: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-whatsapp:hover {
+            transform: scale(1.1);
+            background-color: #128C7E;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        /* Destaque B2B */
+        .b2b-badge {
+            position: absolute;
+            top: -12px;
+            right: 20px;
+            background-color: #1e40af;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/5541999999999?text=Olá,%20gostaria%20de%20um%20orçamento%20para%20minha%20empresa" class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header Section -->
+    <header class="bg-white shadow-sm fixed w-full top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center">
+    <!-- Se sua logo estiver na pasta "images" -->
+    <img src="imagens/logo.png" alt="Logo Transportadora Boruch" class="h-12 mr-3">
+    <div>
+        <h1 class="text-xl font-bold text-blue-800">Boruch Transportes</h1>
+        <p class="text-xs text-gray-600">Soluções logísticas para empresas</p>
+    </div>
+</div>
+                
+                <nav class="mt-2 md:mt-0">
+                    <ul class="flex flex-col md:flex-row space-y-1 md:space-y-0 md:space-x-6 text-base">
+                        <li><a href="#home" class="text-blue-800 hover:text-blue-600 transition duration-300 font-medium">Início</a></li>
+                        <li><a href="#sobre" class="text-blue-800 hover:text-blue-600 transition duration-300 font-medium">Sobre Nós</a></li>
+                        <li><a href="#servicos" class="text-blue-800 hover:text-blue-600 transition duration-300 font-medium">Serviços</a></li>
+                        <li><a href="#rotas" class="text-blue-800 hover:text-blue-600 transition duration-300 font-medium">Rotas Terceirizadas</a></li>
+                        <li><a href="#contato" class="text-blue-800 hover:text-blue-600 transition duration-300 font-medium">Contato</a></li>
+                        <li>
+                            <a href="#contato" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition duration-300 inline-block">
+                                Solicitar Orçamento
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-blue-900 text-white pt-32 pb-20 md:py-32">
+        <div class="absolute inset-0 bg-cover bg-center opacity-20" style="background-image: url('https://images.unsplash.com/photo-1601584115197-04ecc0da31d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');"></div>
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">
+                Transporte Terceirizado <br> para sua Empresa
+            </h2>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
+                Soluções logísticas personalizadas para otimizar o transporte de cargas da sua empresa.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contato" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg shadow-lg transition duration-300 inline-block text-center">
+                    Solicitar Orçamento <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+                <a href="tel:+5541999999999" class="bg-white hover:bg-gray-100 text-blue-800 font-bold py-3 px-8 rounded-lg shadow-lg transition duration-300 inline-block text-center">
+                    <i class="fas fa-phone-alt mr-2"></i> (41) 9999-9999
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- B2B Focus Section -->
+    <section class="py-12 bg-blue-800 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-2xl font-bold mb-6">Soluções para Empresas</h3>
+            <div class="max-w-4xl mx-auto">
+                <p class="text-lg mb-6">
+                    Na <strong>Boruch Transportes</strong>, entendemos as necessidades específicas do transporte corporativo. Oferecemos rotas terceirizadas fechadas, contratos personalizados e soluções logísticas integradas para otimizar sua cadeia de suprimentos.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+                    <div class="bg-blue-700 p-6 rounded-lg">
+                        <i class="fas fa-file-contract text-3xl mb-4"></i>
+                        <h4 class="font-semibold mb-2">Contratos Personalizados</h4>
+                        <p class="text-sm">Planos sob medida para a necessidade da sua empresa</p>
+                    </div>
+                    <div class="bg-blue-700 p-6 rounded-lg">
+                        <i class="fas fa-route text-3xl mb-4"></i>
+                        <h4 class="font-semibold mb-2">Rotas Exclusivas</h4>
+                        <p class="text-sm">Frotas dedicadas para sua operação logística</p>
+                    </div>
+                    <div class="bg-blue-700 p-6 rounded-lg">
+                        <i class="fas fa-chart-line text-3xl mb-4"></i>
+                        <h4 class="font-semibold mb-2">Relatórios Mensais</h4>
+                        <p class="text-sm">Dados para análise e melhoria contínua</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="sobre" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl md:text-4xl font-bold text-blue-800 mb-4">Sobre a Transportadora Boruch</h3>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1528&q=80" alt="Frota da Transportadora Boruch" class="rounded-lg shadow-xl w-full h-auto object-cover">
+                </div>
+                
+                <div class="md:w-1/2">
+                    <h4 class="text-2xl font-semibold text-blue-800 mb-4">Especialistas em transporte corporativo</h4>
+                    <p class="text-lg leading-relaxed mb-6 text-gray-700">
+                        Fundada para atender exclusivamente o mercado B2B, a <strong>Transportadora Boruch</strong> se consolidou como referência em transporte terceirizado para empresas, oferecendo soluções logísticas completas e personalizadas.
+                    </p>
+                    <p class="text-lg leading-relaxed mb-6 text-gray-700">
+                        Nossa missão é simplificar a cadeia logística das empresas parceiras, garantindo que suas mercadorias sejam transportadas com segurança, agilidade e eficiência, reduzindo custos e aumentando a competitividade.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-4 mt-8">
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <i class="fas fa-calendar-check text-blue-600 text-2xl mb-2"></i>
+                            <h5 class="font-semibold">+5 Anos</h5>
+                            <p class="text-sm text-gray-600">no mercado B2B</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <i class="fas fa-building text-blue-600 text-2xl mb-2"></i>
+                            <h5 class="font-semibold">+50</h5>
+                            <p class="text-sm text-gray-600">empresas atendidas</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <i class="fas fa-route text-blue-600 text-2xl mb-2"></i>
+                            <h5 class="font-semibold">+30</h5>
+                            <p class="text-sm text-gray-600">rotas exclusivas</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <i class="fas fa-percentage text-blue-600 text-2xl mb-2"></i>
+                            <h5 class="font-semibold">100%</h5>
+                            <p class="text-sm text-gray-600">foco em empresas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Routes Section -->
+    <section id="rotas" class="py-16 md:py-24 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl md:text-4xl font-bold text-blue-800 mb-4">Rotas Terceirizadas</h3>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto mt-4">
+                    Oferecemos rotas fechadas e exclusivas para empresas com necessidades específicas de transporte.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Route 1 -->
+                <div class="bg-white p-8 rounded-lg shadow-md service-card transition duration-300">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-3 text-blue-800">Rotas Diárias</h4>
+                    <p class="text-gray-700 mb-4">
+                        Solução para empresas com necessidade de transporte regular entre os mesmos pontos.
+                    </p>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Horários fixos</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Veículo dedicado</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Contrato mensal</li>
+                    </ul>
+                </div>
+                
+                <!-- Route 2 -->
+                <div class="bg-white p-8 rounded-lg shadow-md service-card transition duration-300">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-3 text-blue-800">Rotas Programadas</h4>
+                    <p class="text-gray-700 mb-4">
+                        Para empresas com necessidades sazonais ou períodos específicos de maior demanda.
+                    </p>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Agendamento prévio</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Flexibilidade de horários</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Cobertura garantida</li>
+                    </ul>
+                </div>
+                
+                <!-- Route 3 -->
+                <div class="bg-white p-8 rounded-lg shadow-md service-card transition duration-300">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-3 text-blue-800">Rotas Personalizadas</h4>
+                    <p class="text-gray-700 mb-4">
+                        Desenvolvemos rotas exclusivas de acordo com a necessidade específica da sua empresa.
+                    </p>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Estudo de viabilidade</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Múltiplos pontos</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Solução sob medida</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <p class="text-gray-700 mb-6">Precisa de uma solução personalizada para sua empresa?</p>
+                <a href="#contato" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg shadow-lg transition duration-300">
+                    Fale com nosso time comercial
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="py-16 md:py-24 bg-blue-800 text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl md:text-4xl font-bold mb-4">Fale com o Comercial</h3>
+                <div class="w-20 h-1 bg-blue-400 mx-auto"></div>
+                <p class="text-lg max-w-2xl mx-auto mt-4">
+                    Solicite uma proposta comercial ou tire suas dúvidas com nosso time especializado.
+                </p>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-12">
+                <div class="lg:w-1/2">
+                    <div class="bg-blue-700 p-8 rounded-lg shadow-lg">
+                        <h4 class="text-2xl font-semibold mb-6">Informações Corporativas</h4>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <i class="fas fa-map-marker-alt text-blue-300 text-xl mt-1 mr-4"></i>
+                                <div>
+                                    <h5 class="font-semibold">Endereço</h5>
+                                    <p>R. Primeiro de Janeiro, 446 - Canguiri, Colombo - PR, 83412-470</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <i class="fas fa-phone-alt text-blue-300 text-xl mt-1 mr-4"></i>
+                                <div>
+                                    <h5 class="font-semibold">Telefone Comercial</h5>
+                                    <p>(41) 9999-9999</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <i class="fas fa-envelope text-blue-300 text-xl mt-1 mr-4"></i>
+                                <div>
+                                    <h5 class="font-semibold">E-mail Corporativo</h5>
+                                    <p> Boruchtransportesmarketing@gmail.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <i class="fas fa-clock text-blue-300 text-xl mt-1 mr-4"></i>
+                                <div>
+                                    <h5 class="font-semibold">Horário Comercial</h5>
+                                    <p>Segunda a Sexta: 8h às 18h</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-gray-800">
+                        <h4 class="text-2xl font-semibold mb-6 text-blue-800">Solicite uma Proposta</h4>
+                        <form id="contactForm" class="space-y-4">
+                            <div>
+                                <label for="nome" class="block text-gray-700 font-medium mb-1">Nome Completo*</label>
+                                <input type="text" id="nome" name="nome" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" required>
+                            </div>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="empresa" class="block text-gray-700 font-medium mb-1">Empresa*</label>
+                                    <input type="text" id="empresa" name="empresa" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" required>
+                                </div>
+                                <div>
+                                    <label for="cargo" class="block text-gray-700 font-medium mb-1">Cargo*</label>
+                                    <input type="text" id="cargo" name="cargo" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" required>
+                                </div>
+                            </div>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="email" class="block text-gray-700 font-medium mb-1">E-mail Corporativo*</label>
+                                    <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" required>
+                                </div>
+                                <div>
+                                    <label for="telefone" class="block text-gray-700 font-medium mb-1">Telefone*</label>
+                                    <input type="tel" id="telefone" name="telefone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" required>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="servico" class="block text-gray-700 font-medium mb-1">Tipo de Serviço*</label>
+                                <select id="servico" name="servico" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" required>
+                                    <option value="">Selecione...</option>
+                                    <option value="rota-diaria">Rota Diária</option>
+                                    <option value="rota-programada">Rota Programada</option>
+                                    <option value="rota-personalizada">Rota Personalizada</option>
+                                    <option value="outros">Outros</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label for="mensagem" class="block text-gray-700 font-medium mb-1">Descreva sua Necessidade*</label>
+                                <textarea id="mensagem" name="mensagem" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" required></textarea>
+                            </div>
+                            
+                            <div class="pt-2">
+                                <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg shadow-lg transition duration-300">
+                                    Enviar Solicitação
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <img src="https://cdn-icons-png.flaticon.com/512/3710/3710205.png" alt="Logo Transportadora Boruch" class="h-10 mr-3">
+                        <h4 class="text-xl font-bold text-white">Boruch Transportes</h4>
+                    </div>
+                    <p class="mb-4">
+                        Especialistas em transporte terceirizado para empresas com soluções logísticas personalizadas.
+                    </p>
+                    <p class="text-sm text-gray-500">
+                        CNPJ: XX.XXX.XXX/0001-XX
+                    </p>
+                </div>
+                
+                <div>
+                    <h5 class="text-lg font-semibold text-white mb-4">Links Rápidos</h5>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="hover:text-white transition duration-300">Início</a></li>
+                        <li><a href="#sobre" class="hover:text-white transition duration-300">Sobre Nós</a></li>
+                        <li><a href="#rotas" class="hover:text-white transition duration-300">Rotas Terceirizadas</a></li>
+                        <li><a href="#contato" class="hover:text-white transition duration-300">Contato Comercial</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="text-lg font-semibold text-white mb-4">Serviços Corporativos</h5>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white transition duration-300">Rotas Diárias</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-300">Rotas Programadas</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-300">Rotas Personalizadas</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-300">Consultoria Logística</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="text-lg font-semibold text-white mb-4">Contato Comercial</h5>
+                    <address class="not-italic">
+                        <p class="mb-2"><i class="fas fa-map-marker-alt mr-2"></i> R. Primeiro de Janeiro, 446 - Colombo/PR</p>
+                        <p class="mb-2"><i class="fas fa-phone-alt mr-2"></i> (41) 9999-9999</p>
+                        <p class="mb-2"><i class="fas fa-envelope mr-2"></i> comercial@boruchtransportes.com.br</p>
+                        <p><i class="fas fa-clock mr-2"></i> Seg-Sex: 8h-18h</p>
+                    </address>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p>&copy; 2023 Transportadora Boruch. Todos os direitos reservados.</p>
+                    <div class="flex space-x-6 mt-4 md:mt-0">
+                        <a href="#" class="hover:text-white transition duration-300">Termos de Serviço</a>
+                        <a href="#" class="hover:text-white transition duration-300">Política de Privacidade</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Menu scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+        
+        // Form Validation
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Basic validation
+            const nome = document.getElementById('nome').value;
+            const empresa = document.getElementById('empresa').value;
+            const email = document.getElementById('email').value;
+            
+            if(nome && empresa && email) {
+                // Here you would typically send the form data to your server
+                alert('Obrigado por sua mensagem! Nosso time comercial entrará em contato em breve.');
+                this.reset();
+            } else {
+                alert('Por favor, preencha todos os campos obrigatórios.');
+            }
+        });
+        
+        // Phone Mask
+        document.getElementById('telefone').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            
+            if (value.length > 2) {
+                value = `(${value.substring(0, 2)}) ${value.substring(2)}`;
+            }
+            
+            if (value.length > 10) {
+                value = `${value.substring(0, 10)}-${value.substring(10, 14)}`;
+            }
+            
+            e.target.value = value;
+        });
+    </script>
+</body>
+</html>
